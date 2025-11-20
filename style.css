@@ -1,0 +1,227 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #222;
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+#header-img {
+  width: 60px;
+  height: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #00bcd4;
+}
+
+/* Main Content */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* About Us Section */
+.about_us {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.about_us h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.about_us p {
+  max-width: 800px;
+  margin: 0 auto 2rem;
+}
+
+#video {
+  width: 80%;
+  height: 400px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+
+/* Catalogue Section */
+.our_catalogue {
+  text-align: center;
+  padding: 2rem 0;
+  background-color: #fff;
+}
+
+.our_catalogue h1 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.our_catalogue div {
+  display: inline-block;
+  margin: 1rem;
+  padding: 1rem;
+  border-radius: 10px;
+  background: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.our_catalogue img {
+  width: 250px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.our_catalogue button {
+  margin-top: 0.75rem;
+  padding: 0.5rem 1.2rem;
+  background-color: #00bcd4;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.our_catalogue button:hover {
+  background-color: #0097a7;
+}
+
+/* Contact Section */
+.contact_us {
+  padding: 2rem 0;
+  background-color: #f0f0f0;
+  text-align: center;
+}
+
+.contact_us h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+}
+
+form label {
+  font-weight: 500;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+form input[type="submit"] {
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+form input[type="submit"]:hover {
+  background-color: #0097a7;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+}
+
+footer ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+footer a {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+#copyrightText {
+  font-size: 0.8rem;
+  color: #aaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .our_catalogue div {
+    display: block;
+    margin: 1rem auto;
+  }
+
+  #video {
+    width: 100%;
+    height: auto;
+  }
+}
